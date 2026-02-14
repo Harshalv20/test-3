@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do - What To Do</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mainbox">
+        <div class="inputbox">
+            <textarea id="taskinput" class="taskinput" placeholder="Enter your task"></textarea>
+            <button id="submitbtn" class="submitbtn">Submit</button>
+        </div>
+
+        <div class="listbox">
+            <table class="listtable">
+                <thead>
+                    <tr>
+                        <th class="tlpart">Task</th>
+                        <th class="trpart">Action</th>
+                    </tr>
+                </thead>
+                <tbody id="tablebody">
+                   <tr>
+                    <td> 
+                        <div class="withoutentry">
+                         <h2> Your Tasks Will Available Here </h2> 
+                         <img src="nothing.svg" alt="hey" class="nothing">
+                    </div>
+                </td>
+                
+                   </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+.mainbox{
+    
+    background-image: url('todo.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.inputbox{
+    background-color: transparent;
+    height: 10%;
+    width: 50%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    border: 2px solid white;
+    border-radius: 11px;
+
+}
+
+.taskinput{
+    height: 70%;
+    width: 80%;
+    border-radius: 11px;
+    opacity: 40%;
+    font-size: large;
+    color: rgb(255, 0, 0);
+    border: 2px solid black;
+}
+
+.submitbtn{
+    height: 35%;
+    width: 10%;
+    border-radius: 11px;
+    opacity: 50%;
+}
+.submitbtn:hover{
+    opacity: 100%;
+}
+
+.listbox{
+    background-color: transparent;
+    height: 50%;
+    width: 50%;
+    margin-top: 21px;
+    
+    border-radius: 11px;
+   
+}
+.withoutentry{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nothing{
+    margin-left: 21px;
+}
+
+.listtable{
+    border-color: aliceblue;
+    border-spacing: 7px;
+    border-radius: 7px;
+    width: 100%;
+    color: white;
+    border: 2px solid white;
+    
+    
+    
+ 
+}
+.listtable tr, td{
+    border: 1px solid rgb(255, 255, 255);
+  border-radius: 10px;
+   padding: 7px;
+    word-wrap: break-word;  
+    word-break: break-word; 
+    
+}
+
+.tlpart{
+    max-width: 80%;
+    color: white;
+   
+    
+}
+.trpart{
+    width: 20%;
+    color: white;
+    
+}
+
+.editbtn{
+    background-color: green;
+    border-radius: 7px;
+    padding: 7px;
+    margin-left: 21px;
+    opacity: 60%;
+}
+.editbtn:hover{
+    opacity: 100%;
+}
+.dltbtn{
+    background-color: brown;
+    border-radius: 7px;
+    padding: 7px;
+    margin-left: 7px;
+    opacity: 60%;
+}
+.dltbtn:hover{
+    opacity: 100%;
+}
